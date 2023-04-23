@@ -1,6 +1,6 @@
 Welcome to the FasterForgeForWindows wiki!
 
-For a Demo and Walkthrough of the app, and what it can and cannot do please check out: <Youtube Link> 
+For a Demo and Walkthrough of the app, and what it can and cannot do please check out: Youtube Link 
 For a Setup Guide please check out https://youtu.be/vg42cph9sS0
 
 Current Capabilities:

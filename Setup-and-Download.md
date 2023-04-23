@@ -1,5 +1,6 @@
 Welcome to the FasterForgeForWindows wiki!
 
+For a Demo and Walkthrough of the app, and what it can and cannot do please check out: <Youtube Link> 
 For a Setup Guide please check out https://youtu.be/vg42cph9sS0
 
 Current Capabilities:
@@ -12,16 +13,19 @@ Current Limitations:
 - Holding cards in multiple wallets will likely render app unusable or unreliable
 
 Change Log:
+4/23/2023
+- Large refactor to support accounts with multiple wallets
+- UI improvements for Forge+ screen
+- Added Quantity selection to Forging to Shadow (In addition to existing Meteorite)
+- Various bug fixes and stability improvements
+
 4/16/2023
 - Public Release
 
-Planned Improvements:
-- Support for Multiple Wallets similar to current Official GU Forge
+Potential Future Improvements:
 - Filtering/Sorting on Forge page
-- Quantity forging for Shadow/Gold/Diamond Forging
+- Quantity forging for Gold/Diamond Forging
 - Psuedo-automatic forging across 2+ Qualities, ex: Select Gold desired shine, generates Meteorite forges, user signs, once reflected in inventory app automatically generates Shadow to Gold forge request without user intervention, for the user to sign. 
 
+[FasterForgeByApocalypseGU_public_v0.3.0.01.zip](https://github.com/ApocalypseGU/FasterForgeForWindows/files/11305110/FasterForgeByApocalypseGU_public_v0.3.0.01.zip)
 
-I will expand this later
-
-[FasterForgeByApocalypseGU_public_v0.2.1.01.zip](https://github.com/ApocalypseGU/FasterForgeForWindows/files/11244973/FasterForgeByApocalypseGU_public_v0.2.1.01.zip)

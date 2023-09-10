@@ -13,6 +13,12 @@ Current Limitations:
 - Holding cards in multiple wallets will likely render app unusable or unreliable
 
 Change Log:
+9/10/2023
+- Minor underlying updates
+- Various bug fixes and stability improvements
+- Added more logging and debugging capabilities in the case of errors
+- Stay tuned for the web version!
+
 4/23/2023
 - Large refactor to support accounts with multiple wallets
 - UI improvements for Forge+ screen
@@ -27,5 +33,5 @@ Potential Future Improvements:
 - Quantity forging for Gold/Diamond Forging
 - Psuedo-automatic forging across 2+ Qualities, ex: Select Gold desired shine, generates Meteorite forges, user signs, once reflected in inventory app automatically generates Shadow to Gold forge request without user intervention, for the user to sign. 
 
-[FasterForgeByApocalypseGU_public_v0.3.0.01.zip](https://github.com/ApocalypseGU/FasterForgeForWindows/files/11305110/FasterForgeByApocalypseGU_public_v0.3.0.01.zip)
+[FasterForgeByApocalypseGU_custom_v0.3.0.6.zip](https://github.com/ApocalypseGU/FasterForgeForWindows/files/12569991/FasterForgeByApocalypseGU_custom_v0.3.0.6.zip)
 

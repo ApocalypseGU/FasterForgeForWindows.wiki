@@ -13,6 +13,7 @@ Current Limitations:
 - Holding cards in multiple wallets will likely render app unusable or unreliable
 
 Change Log:
+
 9/10/2023
 - Minor underlying updates
 - Various bug fixes and stability improvements

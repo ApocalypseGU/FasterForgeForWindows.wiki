@@ -31,8 +31,9 @@ Change Log:
 
 Potential Future Improvements:
 - Filtering/Sorting on Forge page
+
 - Quantity forging for Gold/Diamond Forging
 - Psuedo-automatic forging across 2+ Qualities, ex: Select Gold desired shine, generates Meteorite forges, user signs, once reflected in inventory app automatically generates Shadow to Gold forge request without user intervention, for the user to sign. 
 
-[FasterForgeByApocalypseGU_custom_v0.3.0.6.zip](https://github.com/ApocalypseGU/FasterForgeForWindows/files/12569991/FasterForgeByApocalypseGU_custom_v0.3.0.6.zip)
+[FasterForgeByApocalypseGU_custom_v0.3.0.7.zip](https://github.com/ApocalypseGU/FasterForgeForWindows/files/12773072/FasterForgeByApocalypseGU_custom_v0.3.0.7.zip)
 
